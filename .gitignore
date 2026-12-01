@@ -16,3 +16,5 @@ out/
 
 ## Generated code
 **/main/generated/
+
+/src/main/resources/
