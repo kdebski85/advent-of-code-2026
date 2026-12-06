@@ -16,6 +16,16 @@ public class ParsingUtils {
         return result;
     }
 
+    public static List<Integer> uints(String s) {
+        Scanner sc = new Scanner(s);
+        List<Integer> result = new ArrayList<>();
+        String number;
+        while ((number = sc.findInLine("\\d+")) != null) {
+            result.add(Integer.parseInt(number));
+        }
+        return result;
+    }
+
     public static Integer[] integerArray(String s) {
         return ints(s).toArray(Integer[]::new);
     }
